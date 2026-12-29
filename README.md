@@ -2,6 +2,8 @@
 
 이 가이드를 따라 하면 클로드가 인터넷에서 **장학금을 찾아 정리하고, 지원서의 빈칸을 미리 채우고, 교재와 노트북의 가격을 비교해** 줍니다. 컴퓨터가 익숙하지 않아도 위에서부터 한 단계씩 하면 됩니다. 맥(Mac)을 기준으로 설명합니다.
 
+**[PDF로 내려받기](https://github.com/supportyourinfluence-glitch/claude-practice-for-college-student/raw/main/claude-guide.pdf)** (8쪽, 전체 내용)
+
 ## 순서
 
 1. [설치하기](01-설치하기.md)
