@@ -1,1 +1,3 @@
-# claude-practice-for-college-student
+# 대학생 조카를 위한 클로드 실습
+
+클로드(Claude)를 직접 써 보며 익히는 실습 자료를 모으는 곳입니다.
